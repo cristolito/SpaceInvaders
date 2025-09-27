@@ -21,6 +21,7 @@ public class Alien extends SpaceCharacter
         moveRight=true;
     }
 
+    // Este comentario fue agregado
     public void mover(){
 
     }
